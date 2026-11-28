@@ -3,6 +3,7 @@ data/raw/*
 data/interim/*
 data/processed/*
 !data/**/.gitkeep
+experiments/downloads/*
 
 # Python
 __pycache__/
